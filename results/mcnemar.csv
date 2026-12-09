@@ -1,0 +1,4 @@
+baseline,cnn_right_other_wrong,cnn_wrong_other_right,p_value
+B1 TF-IDF + SVM,89,36,3.302950592553676e-06
+B2 IndoBERT + linear,14,12,0.8445192674729399
+B3 IndoBERT + BiLSTM,13,16,0.7103465689955667

@@ -1,0 +1,192 @@
+{
+  "n": 9877,
+  "label_distribution": {
+    "neutral": 5625,
+    "negative": 1129,
+    "positive": 3123
+  },
+  "label_distribution_%": {
+    "neutral": 56.95,
+    "negative": 11.43,
+    "positive": 31.62
+  },
+  "texts_with_lexicon_hit_%": 49.87,
+  "neutral_because_no_hit_%": 50.13,
+  "lexicon_size": {
+    "sentiment_words": 1724,
+    "boosters": 30,
+    "idioms": 92,
+    "emoticons": 96,
+    "negations": 10
+  },
+  "neutralized_words": {
+    "kok": -2,
+    "mana": -4,
+    "tuh": -2,
+    "doang": -2,
+    "cuma": -2
+  },
+  "lexicon_sig": "neutralize=cuma,dimana,doang,kok,mana,tuh",
+  "most_frequent_matched_terms": [
+    [
+      "terima kasih",
+      564
+    ],
+    [
+      "keren",
+      310
+    ],
+    [
+      "bagus",
+      274
+    ],
+    [
+      "mantap",
+      233
+    ],
+    [
+      "seperti",
+      218
+    ],
+    [
+      "suka",
+      179
+    ],
+    [
+      "sukses",
+      172
+    ],
+    [
+      "bermanfaat",
+      157
+    ],
+    [
+      "baik",
+      156
+    ],
+    [
+      "lama",
+      145
+    ],
+    [
+      "benar",
+      117
+    ],
+    [
+      "sesuai",
+      107
+    ],
+    [
+      "sehat",
+      105
+    ],
+    [
+      "asli",
+      95
+    ],
+    [
+      "mohon",
+      91
+    ],
+    [
+      "belajar",
+      88
+    ],
+    [
+      "berhasil",
+      85
+    ],
+    [
+      "konsisten",
+      83
+    ],
+    [
+      "salah",
+      79
+    ],
+    [
+      "gagal",
+      78
+    ],
+    [
+      "drama",
+      75
+    ],
+    [
+      "membantu",
+      73
+    ],
+    [
+      "panjang",
+      73
+    ],
+    [
+      "pemula",
+      69
+    ],
+    [
+      "mudah",
+      64
+    ],
+    [
+      "menunggu",
+      63
+    ],
+    [
+      "jelas",
+      62
+    ],
+    [
+      "aman",
+      59
+    ],
+    [
+      "cinta",
+      59
+    ],
+    [
+      "lucu",
+      58
+    ],
+    [
+      "wah",
+      56
+    ],
+    [
+      "mirip",
+      55
+    ],
+    [
+      "kurang",
+      50
+    ],
+    [
+      "seru",
+      49
+    ],
+    [
+      "nomor",
+      48
+    ],
+    [
+      "tua",
+      46
+    ],
+    [
+      "semangat",
+      46
+    ],
+    [
+      "setuju",
+      46
+    ],
+    [
+      "berarti",
+      45
+    ],
+    [
+      "berbagi",
+      44
+    ]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "raw_total": 16385,
+  "raw_by_source": {
+    "youtube": 13157,
+    "tiktok": 3228
+  },
+  "after_id_dedup": 16385,
+  "after_date_filter": 16385,
+  "after_length_filter": 13456,
+  "after_language_filter": 10009,
+  "after_relevance_filter": 10009,
+  "replies_from_threads": 10009,
+  "after_exact_dedup": 9891,
+  "after_near_dedup": 9877,
+  "final_by_source": {
+    "youtube": 9243,
+    "tiktok": 634
+  }
+}

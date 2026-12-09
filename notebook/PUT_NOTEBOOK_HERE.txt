@@ -1,0 +1,1 @@
+Colab: Edit > Clear all outputs, then File > Download > .ipynb, and put the file in this folder.

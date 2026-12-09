@@ -1,0 +1,83 @@
+id,gold,pred,confidence,category
+yt_UgzNQeuvgCM7BZVOYPJ4AaABAg,positive,neutral,0.531,label noise (model arguably correct)
+yt_UgzdqBngzJYCDV1244V4AaABAg,neutral,positive,0.946,mixed sentiment
+yt_UgwmCpkWF62hFNy3eDJ4AaABAg,neutral,positive,0.998,model error
+yt_Ugzj4kO7F9TDdMe5SrV4AaABAg,positive,neutral,0.754,off-topic
+yt_UgxEnAHwCt6bw_zFbxN4AaABAg,negative,neutral,0.952,humour/sarcasm/slang/dialect
+yt_UgyPr2gA2jQyQbnp_Ip4AaABAg,negative,neutral,0.975,model error
+yt_UgzGIpyzs3IYSM2bw294AaABAg,positive,neutral,0.508,label noise (model arguably correct)
+yt_UgxR0ArWjinvYxTnk4h4AaABAg,positive,neutral,0.504,label noise (model arguably correct)
+yt_Ugz503nPc0fKRVUCH0V4AaABAg,neutral,positive,0.744,off-topic
+yt_Ugxays1M2s6XL1Klvkp4AaABAg,negative,neutral,0.53,humour/sarcasm/slang/dialect
+yt_UgwdQZUkpT1nf8dW3eZ4AaABAg,neutral,positive,0.936,model error
+yt_Ugylb5aAE5X17zBCWyB4AaABAg,positive,negative,0.977,mixed sentiment
+yt_UgwvnQTxnjf1GuwgFzd4AaABAg,neutral,positive,0.75,off-topic
+yt_Ugx-CIzB5dupw_9GtOR4AaABAg,neutral,positive,0.654,humour/sarcasm/slang/dialect
+yt_Ugz2kAJZKwc-Mg3zu5d4AaABAg,negative,neutral,1.0,model error
+yt_Ugzez-vUmYmOTKUs7Q94AaABAg,positive,neutral,1.0,model error
+yt_UgwxdKypUbY_n2SugIh4AaABAg,negative,neutral,0.994,off-topic
+yt_UgwGS-O54Xv225-1t754AaABAg,neutral,negative,1.0,humour/sarcasm/slang/dialect
+yt_Ugy6hWj24BT_q04lWlt4AaABAg,neutral,positive,0.993,model error
+yt_UgyApTdEYjovGqIlZtJ4AaABAg,neutral,positive,0.909,label noise (model arguably correct)
+yt_Ugz2USHwaewgKeW52pV4AaABAg,neutral,positive,0.992,label noise (model arguably correct)
+yt_Ugy0PHwKdd5SehszrlF4AaABAg,negative,neutral,0.848,model error
+yt_UgyMJUrQBM43AMfaZpR4AaABAg,neutral,positive,0.63,model error
+yt_Ugzd5WsaS3Y8OYzFU9V4AaABAg,positive,neutral,0.999,humour/sarcasm/slang/dialect
+yt_UgxxFi3zxZ69G2E6hCd4AaABAg,negative,neutral,1.0,label noise (model arguably correct)
+yt_UgzGXDJxm2RAMjRqg-l4AaABAg,positive,negative,0.999,label noise (model arguably correct)
+yt_UgxtuhXigGsHVd0BQ1h4AaABAg,positive,negative,0.608,label noise (model arguably correct)
+yt_UgynsbTef24ced7O3mV4AaABAg,neutral,positive,0.9,model error
+yt_Ugxwh55jwZMUwxsS1694AaABAg,positive,neutral,0.551,off-topic
+yt_Ugy5SCmQxZN990itfLN4AaABAg,negative,positive,1.0,label noise (model arguably correct)
+yt_UgymSkaBhMy3dLvrXd54AaABAg,neutral,negative,0.899,humour/sarcasm/slang/dialect
+yt_UgzakmjFiql9qIplIgp4AaABAg,positive,neutral,0.833,model error
+tt_7575770414413660935,neutral,positive,0.997,model error
+yt_Ugwkw6dwk44e8WR00SR4AaABAg,positive,neutral,0.527,model error
+yt_UgzdlFoMxMDzbOO1I1l4AaABAg,positive,neutral,0.973,model error
+yt_UgxoQco6dvXTSk97u3h4AaABAg,negative,neutral,1.0,humour/sarcasm/slang/dialect
+yt_UgygbveuC_g3TT0jk9R4AaABAg,neutral,positive,0.998,off-topic
+yt_Ugx27sLmeOjcW14yRFp4AaABAg,negative,neutral,1.0,mixed sentiment
+yt_Ugzke3Mxa5B2lU5gKtF4AaABAg,neutral,negative,0.923,label noise (model arguably correct)
+yt_UgzCioV4_7I7uax2pcd4AaABAg,positive,neutral,0.999,label noise (model arguably correct)
+yt_UgwRABVQcA0ganFOpex4AaABAg,positive,neutral,0.541,humour/sarcasm/slang/dialect
+yt_UgwqIH1l1evDe81pZG14AaABAg,negative,positive,0.989,mixed sentiment
+yt_UgxfjGOAP79g28Vx84N4AaABAg,neutral,positive,0.888,model error
+yt_UgwI3VTfsUPTwbSHHAJ4AaABAg,positive,neutral,0.806,model error
+yt_UgyfZpcch0wjT9yCKad4AaABAg,negative,neutral,0.74,mixed sentiment
+yt_Ugw2ukhLC-dbBxGq4zZ4AaABAg,neutral,positive,0.964,mixed sentiment
+yt_UgzDO2q8mmJJxcCe0sJ4AaABAg,negative,positive,0.986,label noise (model arguably correct)
+yt_Ugwc2Z5Ps-XsVopQwf94AaABAg,neutral,positive,0.999,label noise (model arguably correct)
+yt_UgxBQMsD70n_vZ9EczJ4AaABAg,neutral,negative,0.998,label noise (model arguably correct)
+yt_UgzAPXFsJveS_mfMmYN4AaABAg,neutral,positive,0.994,mixed sentiment
+yt_UgzOyden-81pSxTYbgl4AaABAg,negative,positive,0.992,mixed sentiment
+yt_UgzITEWGxbNxFxktWiF4AaABAg,neutral,negative,1.0,label noise (model arguably correct)
+yt_UgzcoDNdYvGa-cmG5Dx4AaABAg,positive,neutral,0.752,label noise (model arguably correct)
+yt_UgxXR6X-RqXoL1SOw1F4AaABAg,positive,neutral,0.959,mixed sentiment
+yt_UgyP6ibWo8Q_6vr5HEN4AaABAg,negative,positive,0.848,model error
+yt_Ugxj51ffCH9RmsXxvyl4AaABAg,neutral,positive,0.996,mixed sentiment
+yt_Ugy9LCJhntX85CU0yMt4AaABAg,negative,neutral,0.873,mixed sentiment
+yt_UgyPSjyyIq8pBgqotWJ4AaABAg,neutral,positive,0.999,model error
+yt_UgzexlytG4gwFuSOhNB4AaABAg,negative,neutral,0.998,humour/sarcasm/slang/dialect
+yt_Ugy4pha340sc_N0UTyB4AaABAg,positive,negative,1.0,model error
+yt_Ugz5YbmKMDFMf-p7USR4AaABAg,neutral,negative,0.958,mixed sentiment
+yt_Ugwy4bHowK22cx5Waid4AaABAg,neutral,positive,1.0,off-topic
+yt_UgyYvJZ4QWmhgXnfWPt4AaABAg,neutral,positive,0.869,model error
+yt_Ugx8HVDFI5fqYY-ToMB4AaABAg,neutral,positive,0.996,label noise (model arguably correct)
+tt_7703458746719486740,negative,neutral,0.859,off-topic
+yt_UgyC95hRGgzoRy1UHiJ4AaABAg,neutral,positive,0.609,label noise (model arguably correct)
+tt_7703870371909092116,positive,neutral,0.856,off-topic
+yt_Ugx85q4eX4_ul2bFxAh4AaABAg,neutral,positive,1.0,label noise (model arguably correct)
+yt_UgyjzvadgOu0oxvbxrN4AaABAg,positive,neutral,0.551,off-topic
+yt_UgypvW9BVAV0R19lxLF4AaABAg,neutral,positive,0.985,label noise (model arguably correct)
+yt_UgyE0Um4NzpSkDeZg5N4AaABAg,negative,neutral,0.66,off-topic
+yt_UgwCEVMR-nv_c8dpo654AaABAg,positive,negative,0.92,model error
+yt_Ugx13OsOLGYt1DMxJHp4AaABAg,neutral,negative,0.993,humour/sarcasm/slang/dialect
+yt_UgyBVwFigPrOVnloBAZ4AaABAg,negative,neutral,0.633,mixed sentiment
+yt_Ugxw5MJOyx-XDnIwSCt4AaABAg,negative,positive,0.96,model error
+yt_Ugw685QYsmmZgrLZ3C94AaABAg,negative,positive,0.993,model error
+tt_7713974944208175879,positive,neutral,0.529,label noise (model arguably correct)
+yt_UgyIut_2O6QU29WeWPp4AaABAg,neutral,negative,0.589,label noise (model arguably correct)
+yt_Ugz3qVtQerADc06x8dV4AaABAg,positive,neutral,0.724,mixed sentiment
+yt_UgzKG9cpn7nOMxIDM6Z4AaABAg,neutral,negative,1.0,label noise (model arguably correct)
+yt_UgwfHMaHBhP1iaDplZN4AaABAg,negative,positive,0.654,model error
+yt_Ugz4L48z3aREW_FY9yt4AaABAg,positive,negative,0.979,mixed sentiment

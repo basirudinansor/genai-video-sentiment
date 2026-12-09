@@ -1,0 +1,270 @@
+{
+  "n": 9877,
+  "overall_%": {
+    "neutral": 56.95,
+    "positive": 31.62,
+    "negative": 11.43
+  },
+  "by_source_%": {
+    "tiktok": {
+      "negative": 15.14,
+      "neutral": 62.62,
+      "positive": 22.24
+    },
+    "youtube": {
+      "negative": 11.18,
+      "neutral": 56.56,
+      "positive": 32.26
+    }
+  },
+  "monthly_counts": {
+    "2025-03": {
+      "positive": 55,
+      "neutral": 82,
+      "negative": 50
+    },
+    "2025-04": {
+      "positive": 7,
+      "neutral": 11,
+      "negative": 4
+    },
+    "2025-05": {
+      "positive": 62,
+      "neutral": 103,
+      "negative": 42
+    },
+    "2025-06": {
+      "positive": 218,
+      "neutral": 504,
+      "negative": 79
+    },
+    "2025-07": {
+      "positive": 149,
+      "neutral": 325,
+      "negative": 62
+    },
+    "2025-08": {
+      "positive": 98,
+      "neutral": 182,
+      "negative": 45
+    },
+    "2025-09": {
+      "positive": 62,
+      "neutral": 199,
+      "negative": 45
+    },
+    "2025-10": {
+      "positive": 80,
+      "neutral": 194,
+      "negative": 53
+    },
+    "2025-11": {
+      "positive": 176,
+      "neutral": 285,
+      "negative": 37
+    },
+    "2025-12": {
+      "positive": 83,
+      "neutral": 211,
+      "negative": 27
+    },
+    "2026-01": {
+      "positive": 99,
+      "neutral": 188,
+      "negative": 38
+    },
+    "2026-02": {
+      "positive": 80,
+      "neutral": 150,
+      "negative": 23
+    },
+    "2026-03": {
+      "positive": 49,
+      "neutral": 114,
+      "negative": 14
+    },
+    "2026-04": {
+      "positive": 57,
+      "neutral": 114,
+      "negative": 25
+    },
+    "2026-05": {
+      "positive": 122,
+      "neutral": 183,
+      "negative": 17
+    },
+    "2026-06": {
+      "positive": 71,
+      "neutral": 191,
+      "negative": 49
+    },
+    "2026-07": {
+      "positive": 64,
+      "neutral": 148,
+      "negative": 29
+    },
+    "2026-08": {
+      "positive": 139,
+      "neutral": 225,
+      "negative": 53
+    },
+    "2026-09": {
+      "positive": 209,
+      "neutral": 321,
+      "negative": 74
+    },
+    "2026-10": {
+      "positive": 347,
+      "neutral": 506,
+      "negative": 122
+    },
+    "2026-11": {
+      "positive": 677,
+      "neutral": 1005,
+      "negative": 172
+    },
+    "2026-12": {
+      "positive": 219,
+      "neutral": 384,
+      "negative": 69
+    }
+  },
+  "top_terms": {
+    "positive": [
+      "terima kasih",
+      "terima",
+      "kasih",
+      "keren",
+      "bagus",
+      "mantap",
+      "sangat",
+      "manfaat",
+      "kasih bang",
+      "sukses",
+      "moga",
+      "suka",
+      "selalu",
+      "ilmu",
+      "benar"
+    ],
+    "neutral": [
+      "enggak",
+      "kok",
+      "bang",
+      "bagaimana",
+      "kok enggak",
+      "enggak bang",
+      "bayar",
+      "video",
+      "gratis",
+      "aplikasi",
+      "hd dapat",
+      "tombol",
+      "download",
+      "buat aplikasi",
+      "gratis pilih"
+    ],
+    "negative": [
+      "gagal",
+      "lama",
+      "salah",
+      "perintah",
+      "gagal terus",
+      "bahaya",
+      "keluar",
+      "hilang",
+      "susah",
+      "parah",
+      "lama banget",
+      "fokus",
+      "salah fokus",
+      "fokus sama",
+      "bingung"
+    ]
+  },
+  "video_type_counts": {
+    "comments": {
+      "tutorial": 5425,
+      "non-tutorial": 4452
+    },
+    "videos": {
+      "non-tutorial": 110,
+      "tutorial": 87
+    }
+  },
+  "by_video_type_%": {
+    "non-tutorial": {
+      "negative": 13.88,
+      "neutral": 51.82,
+      "positive": 34.3
+    },
+    "tutorial": {
+      "negative": 9.42,
+      "neutral": 61.16,
+      "positive": 29.42
+    }
+  },
+  "ethics_share_%": {
+    "all": 1.47,
+    "non-tutorial": 2.27,
+    "tutorial": 0.81
+  },
+  "ethics_by_label_%": {
+    "negative": 62.07,
+    "neutral": 20.0,
+    "positive": 17.93
+  },
+  "top_terms_non_tutorial": {
+    "positive": [
+      "bagus",
+      "keren",
+      "suka",
+      "terima kasih",
+      "mantap",
+      "cerita",
+      "terima",
+      "benar",
+      "baik",
+      "kasih",
+      "sangat",
+      "lucu",
+      "moga",
+      "ajar",
+      "tuju"
+    ],
+    "neutral": [
+      "bang",
+      "nama",
+      "kok",
+      "bagaimana",
+      "gua",
+      "apa",
+      "bahasa",
+      "enggak",
+      "gambar buat",
+      "rumah bahkan",
+      "desa indonesia",
+      "bahkan orang",
+      "bahasa inggris",
+      "desa rumah",
+      "inggris"
+    ],
+    "negative": [
+      "salah",
+      "fokus",
+      "lama",
+      "salah fokus",
+      "parah",
+      "bahaya",
+      "fitnah",
+      "fokus sama",
+      "seram",
+      "perintah",
+      "gagal",
+      "korupsi",
+      "anjing",
+      "susah",
+      "waduh"
+    ]
+  }
+}

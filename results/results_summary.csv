@@ -1,0 +1,5 @@
+model,n_seeds,accuracy,macro_f1,mcnemar_p
+B1 TF-IDF + SVM,5,86.34 ± 0.00,80.10 ± 0.00,3.3e-06
+B2 IndoBERT + linear,5,91.66 ± 0.30,88.86 ± 0.28,0.845
+B3 IndoBERT + BiLSTM,5,91.80 ± 0.48,88.89 ± 0.64,0.71
+B4 IndoBERT + CNN (ours),5,91.42 ± 0.60,88.68 ± 0.68,
